@@ -1,0 +1,11 @@
+.hero {
+  min-height: 80vh;
+}
+.hero h1, .hero p {
+  text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
